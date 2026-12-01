@@ -1,7 +1,7 @@
 {
   "id": "./?app=bangladesh-launch-tracker",
-  "name": "Bangladesh Launch Tracker",
-"short_name": "Bangladesh Launch Tracker",
+  "name": "BD Launch Tracker",
+  "short_name": "BD Launch Tracker",
   "description": "বাংলাদেশের লঞ্চ, নৌপথ, রুট, ঘাট ও সময়সূচির তথ্য জানার অ্যাপ।",
   "start_url": "./",
   "scope": "./",
@@ -11,22 +11,14 @@
   "lang": "bn",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
-      "src": "./icon-512.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "type": "image/png"
     }
   ]
 }
