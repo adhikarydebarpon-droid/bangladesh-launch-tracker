@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Bangladesh Launch Tracker",
-  "short_name": "Launch Tracker",
+"short_name": "Bangladesh Launch Tracker",
   "description": "বাংলাদেশের লঞ্চ, নৌপথ, রুট, ঘাট ও সময়সূচির তথ্য জানার অ্যাপ।",
   "start_url": "./",
   "scope": "./",
