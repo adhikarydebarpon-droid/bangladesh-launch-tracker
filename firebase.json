@@ -1,0 +1,24 @@
+{
+  "database": {
+    "rules": "firebase/database.rules.json"
+  },
+  "functions": [
+    {
+      "source": "firebase",
+      "codebase": "default",
+      "runtime": "nodejs20"
+    }
+  ],
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "firebase/**",
+      "tests/**",
+      "README.txt"
+    ],
+    "cleanUrls": true
+  }
+}
