@@ -1,0 +1,18 @@
+{
+  "database": {
+    "rules": "firebase/database.rules.json"
+  },
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      "firebase/**",
+      "tests/**",
+      "README.txt",
+      "README-BN.txt"
+    ],
+    "cleanUrls": true
+  }
+}
